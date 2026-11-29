@@ -1,0 +1,14 @@
+[build]
+  publish = "public"
+[[redirects]]
+  from = "/adminhu"
+  to = "/admin.html"
+  status = 200
+[[redirects]]
+  from = "/adminhu/"
+  to = "/admin.html"
+  status = 200
+[[redirects]]
+  from = "/site/*"
+  to = "/site.html"
+  status = 200
